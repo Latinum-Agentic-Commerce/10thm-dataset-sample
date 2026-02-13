@@ -1,0 +1,17 @@
+# Harbor jobs output
+jobs/
+
+# Environment files
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Lean build artifacts
+.lake/
+lake-packages/
+build/
+
+# Docker
+*.log

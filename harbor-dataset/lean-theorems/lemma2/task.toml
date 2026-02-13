@@ -1,0 +1,13 @@
+[metadata]
+author_email = "dennj.osele@gmail.com"
+author_name = "Dennj Osele"
+difficulty = "expert"
+category = "theorem-proving"
+tags = ["lean4", "mathlib", "fourier-transform", "autocorrelation", "wiener-khinchin"]
+
+[verifier]
+timeout_seconds = 300
+
+[agent]
+timeout_seconds = 1800
+setup_timeout_seconds = 1200

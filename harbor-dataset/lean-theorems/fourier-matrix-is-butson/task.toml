@@ -1,0 +1,13 @@
+[metadata]
+author_email = "dennj.osele@gmail.com"
+author_name = "Dennj Osele"
+difficulty = "hard"
+category = "theorem-proving"
+tags = ["lean4", "mathlib", "linear-algebra", "matrices", "roots-of-unity", "butson-hadamard"]
+
+[verifier]
+timeout_seconds = 600
+
+[agent]
+timeout_seconds = 3600
+setup_timeout_seconds = 1200

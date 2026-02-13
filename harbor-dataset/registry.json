@@ -1,0 +1,13 @@
+{
+  "name": "lean-theorems",
+  "version": "1.0",
+  "description": "Lean 4 theorem proving benchmark for evaluating formal mathematics capabilities. Tasks require converting English mathematical statements to formal Lean 4 proofs using Mathlib.",
+  "tasks": [
+    {
+      "name": "vanishing-roots-unity",
+      "git_url": "https://github.com/YOUR_ORG/lean-theorems-dataset.git",
+      "git_commit_id": "REPLACE_WITH_COMMIT_HASH",
+      "path": "lean-theorems/vanishing-roots-unity"
+    }
+  ]
+}
